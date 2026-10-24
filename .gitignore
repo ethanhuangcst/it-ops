@@ -7,10 +7,17 @@
 *.secrets
 **/*.secret
 **/*.secrets
+.secrets.*
+.env
+.env.*
+*.pem
+*.key
+*.p12
 
 # macOS
 .DS_Store
 
 # Local scratch
 tmp/
+.tmp/
 *.log
