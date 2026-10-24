@@ -1,0 +1,16 @@
+# Secrets — never commit.
+.secret
+.secrets
+.secret/
+.secrets/
+*.secret
+*.secrets
+**/*.secret
+**/*.secrets
+
+# macOS
+.DS_Store
+
+# Local scratch
+tmp/
+*.log
