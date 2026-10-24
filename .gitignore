@@ -1,0 +1,15 @@
+# Secrets — never commit
+.secrets
+.secrets.*
+*.secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# macOS
+.DS_Store
+
+# Local scratch
+.tmp/
